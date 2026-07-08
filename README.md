@@ -2,70 +2,93 @@
 
 ### Business Intelligence Analyst
 
-Business Intelligence professional focused on transforming data into strategic insights through analytics, reporting, and data visualization.
+Business Intelligence professional focused on transforming business data into strategic insights through analytics, reporting, and data visualization.
 
 I design interactive dashboards, build efficient data models, and develop Business Intelligence solutions that support informed decision-making and business performance.
 
-<br>
+<p align="left">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristiancamiloriveraal)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:camiloriveraal@gmail.com)
+<a href="https://www.linkedin.com/in/cristiancamiloriveraal/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
----
-
-## Core Expertise
-
-- Business Intelligence
-- Data Analytics
-- Data Visualization
-- Data Modeling
-- Power BI
-- SQL
-- DAX
-- Power Query
-- Microsoft Excel
-- Git
-
----
-
-## Current Focus
-
-- Microsoft Fabric
-- Azure Data Platform
-- Advanced SQL
-- Python for Data Analytics
-
----
-
-## Professional Portfolio
-
-This GitHub showcases projects focused on:
-
-- Executive Dashboards
-- Sales Analytics
-- Financial Analytics
-- Business Performance Reporting
-- SQL Data Analysis
-- Business Intelligence Solutions
-
----
-
-## GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=CamiloRiveraal&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiloRiveraal&layout=compact&theme=transparent&hide_border=true"/>
+<a href="mailto:camiloriveraal@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
-## Professional Objective
+# Tech Stack
 
-To help organizations transform data into actionable insights through modern Business Intelligence solutions that improve performance, support strategic decision-making, and create measurable business value.
+<p>
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Power_Query-00B294?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+
+</p>
 
 ---
 
-> **Turning business data into strategic decisions.**
+# Areas of Expertise
+
+- Business Intelligence
+- Data Analytics
+- Data Visualization
+- Data Modeling
+- Dashboard Development
+- KPI Reporting
+- SQL Querying
+- Power BI Development
+
+---
+
+# Currently Learning
+
+- Microsoft Fabric
+- Azure Data Platform
+- Python for Data Analytics
+
+---
+
+# Featured Projects
+
+📊 Executive Sales Dashboard
+
+💰 Financial Performance Dashboard
+
+👥 HR Analytics Dashboard
+
+📈 Business Performance Dashboard
+
+🗄 SQL Business Reporting
+
+---
+
+# Professional Objective
+
+To design Business Intelligence solutions that transform data into strategic decisions and measurable business value.
+
+---
+
+### Let's Connect
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/cristiancamiloriveraal/
+
+📧 Email
+
+camiloriveraal@gmail.com
