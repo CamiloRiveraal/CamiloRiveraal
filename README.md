@@ -1,10 +1,15 @@
 # Cristian Camilo Rivera
 
-## Business Intelligence Analyst
+### Business Intelligence Analyst
 
 Business Intelligence professional focused on transforming data into strategic insights through analytics, reporting, and data visualization.
 
-Experienced in designing interactive Power BI dashboards, developing efficient data models, and delivering reliable business intelligence solutions that support informed decision-making.
+I design interactive dashboards, build efficient data models, and develop Business Intelligence solutions that support informed decision-making and business performance.
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristiancamiloriveraal)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:camiloriveraal@gmail.com)
 
 ---
 
@@ -32,16 +37,28 @@ Experienced in designing interactive Power BI dashboards, developing efficient d
 
 ---
 
-## Portfolio
+## Professional Portfolio
 
-This repository showcases projects focused on:
+This GitHub showcases projects focused on:
 
 - Executive Dashboards
-- Sales Performance Analytics
+- Sales Analytics
 - Financial Analytics
-- HR Analytics
+- Business Performance Reporting
 - SQL Data Analysis
 - Business Intelligence Solutions
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=CamiloRiveraal&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiloRiveraal&layout=compact&theme=transparent&hide_border=true"/>
+
+</p>
 
 ---
 
@@ -51,13 +68,4 @@ To help organizations transform data into actionable insights through modern Bus
 
 ---
 
-## Connect
-
-💼 LinkedIn  
-www.linkedin.com/in/cristiancamiloriveraal
-
-📧 Email  
-camiloriveraal@gmail.com
----
-
-### ⭐ "Turning data into business value through Business Intelligence."
+> **Turning business data into strategic decisions.**
